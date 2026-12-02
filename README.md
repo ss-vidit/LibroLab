@@ -56,29 +56,14 @@ Selling a used book online rarely makes sense with courier costs and platform co
 
 ## Architecture
 
-```text
-+--------------------------+   +--------------------------+   +--------------------------+
-¦  Android App (APK / AAB) ¦   ¦    Browser PWA (/app/)   ¦   ¦   Landing & SEO (/)      ¦
-¦  MainActivity.java       ¦   ¦    index.html + app.js   ¦   ¦   landing.html + sitemap ¦
-¦  (local assets WebView)  ¦   ¦    + sw.js offline cache ¦   ¦   robots.txt + JSON-LD   ¦
-+--------------------------+   +--------------------------+   +--------------------------+
-             ¦ HTTPS                        ¦ HTTPS                        ¦ HTTPS
-             +------------------------------+------------------------------+
-                                            ?
-                             +------------------------------+
-                             ¦   PythonAnywhere WSGI        ¦
-                             ¦   pythonanywhere/wsgi.py     ¦
-                             +------------------------------+
-                                            ?
-                             +------------------------------+
-                             ¦   Backend API (server.py)    ¦
-                             ¦   LibroLabHandler + Service  ¦
-                             +------------------------------+
-                                    ?               ?
-                       +-----------------+   +-----------------+
-                       ¦ SQLite (WAL)    ¦   ¦ Disk Media      ¦
-                       ¦ 11 Tables       ¦   ¦ /media/*.jpg    ¦
-                       +-----------------+   +-----------------+
+```mermaid
+flowchart TD
+    A["Android App (APK / AAB)<br/>MainActivity.java (local assets)"] -->|HTTPS| W
+    B["Browser PWA (/app/)<br/>index.html + app.js + sw.js"] -->|HTTPS| W
+    C["Landing & SEO (/)<br/>landing.html + sitemap + JSON-LD"] -->|HTTPS| W
+    W["PythonAnywhere WSGI<br/>pythonanywhere/wsgi.py"] --> S["Backend API (backend/server.py)<br/>LibroLabHandler + LibroLabService"]
+    S --> DB[("SQLite (WAL Mode)<br/>11 Tables")]
+    S --> FS["Disk Media<br/>/media/*.jpg, .png, .webp"]
 ```
 
 ### Tech Stack
