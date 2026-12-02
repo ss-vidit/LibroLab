@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://prateekss.pythonanywhere.com/">Live Website</a> •
-  <a href="https://prateekss.pythonanywhere.com/app/">Open Web App (PWA)</a> •
-  <a href="#screenshots">Screenshots</a> •
-  <a href="#architecture">Architecture</a> •
+  <a href="https://prateekss.pythonanywhere.com/">Live Website</a> â€¢
+  <a href="https://prateekss.pythonanywhere.com/app/">Open Web App (PWA)</a> â€¢
+  <a href="#screenshots">Screenshots</a> â€¢
+  <a href="#architecture">Architecture</a> â€¢
   <a href="#running-locally">Run Locally</a>
 </p>
 
@@ -32,7 +32,7 @@
 
 ## Overview
 
-Selling a ?200–?600 used book online rarely makes sense with courier costs and platform commissions. **LibroLab** keeps book exchanges local across four supported cities (**Pune**, **Mathura**, **Ranchi**, and **Bhubaneswar**) with **no in-app payment gateway**—readers browse listings in their city, message each other in-app, share contact cards only when ready, and meet locally to hand over the book.
+Selling a used book online rarely makes sense with courier costs and platform commissions. **LibroLab** keeps book exchanges local across four supported cities (**Pune**, **Mathura**, **Ranchi**, and **Bhubaneswar**) with **no in-app payment gateway**â€”readers browse listings in their city, message each other in-app, share contact cards only when ready, and meet locally to hand over the book.
 
 ### Key Features
 
@@ -41,7 +41,7 @@ Selling a ?200–?600 used book online rarely makes sense with courier costs and p
 - **Smart Cover Auto-Crop:** Client-side HTML5 Canvas edge detection (`cropBookCover`) crops and compresses uploaded book photos before sending them to the server.
 - **Privacy-First Chat & Contact Cards:** Phone numbers and meetup addresses are never public; they are shared only when a user explicitly taps **Share contact card** in a conversation.
 - **Sold-Listing Privacy Purge:** Marking a book as `sold` retains the record for city sales/revenue metrics while permanently deleting all listing photos from disk and purging chats, favorites, cart items, and reports.
-- **Moderation & Admin Console:** Bidirectional user blocking, listing reporting, 1–5 star ratings, 1-hour listing pinning, password resets, and city-by-city analytics.
+- **Moderation & Admin Console:** Bidirectional user blocking, listing reporting, 1â€“5 star ratings, 1-hour listing pinning, password resets, and city-by-city analytics.
 - **Zero External Dependencies:** Pure Python standard library backend, vanilla HTML/CSS/JS PWA, and a Gradle-free native Android WebView wrapper.
 
 ---
@@ -58,26 +58,26 @@ Selling a ?200–?600 used book online rarely makes sense with courier costs and p
 
 ```text
 +--------------------------+   +--------------------------+   +--------------------------+
-¦  Android App (APK / AAB) ¦   ¦    Browser PWA (/app/)   ¦   ¦   Landing & SEO (/)      ¦
-¦  MainActivity.java       ¦   ¦    index.html + app.js   ¦   ¦   landing.html + sitemap ¦
-¦  (local assets WebView)  ¦   ¦    + sw.js offline cache ¦   ¦   robots.txt + JSON-LD   ¦
+Â¦  Android App (APK / AAB) Â¦   Â¦    Browser PWA (/app/)   Â¦   Â¦   Landing & SEO (/)      Â¦
+Â¦  MainActivity.java       Â¦   Â¦    index.html + app.js   Â¦   Â¦   landing.html + sitemap Â¦
+Â¦  (local assets WebView)  Â¦   Â¦    + sw.js offline cache Â¦   Â¦   robots.txt + JSON-LD   Â¦
 +--------------------------+   +--------------------------+   +--------------------------+
-             ¦ HTTPS                        ¦ HTTPS                        ¦ HTTPS
+             Â¦ HTTPS                        Â¦ HTTPS                        Â¦ HTTPS
              +------------------------------+------------------------------+
                                             ?
                              +------------------------------+
-                             ¦   PythonAnywhere WSGI        ¦
-                             ¦   pythonanywhere/wsgi.py     ¦
+                             Â¦   PythonAnywhere WSGI        Â¦
+                             Â¦   pythonanywhere/wsgi.py     Â¦
                              +------------------------------+
                                             ?
                              +------------------------------+
-                             ¦   Backend API (server.py)    ¦
-                             ¦   LibroLabHandler + Service  ¦
+                             Â¦   Backend API (server.py)    Â¦
+                             Â¦   LibroLabHandler + Service  Â¦
                              +------------------------------+
                                     ?               ?
                        +-----------------+   +-----------------+
-                       ¦ SQLite (WAL)    ¦   ¦ Disk Media      ¦
-                       ¦ 11 Tables       ¦   ¦ /media/*.jpg    ¦
+                       Â¦ SQLite (WAL)    Â¦   Â¦ Disk Media      Â¦
+                       Â¦ 11 Tables       Â¦   Â¦ /media/*.jpg    Â¦
                        +-----------------+   +-----------------+
 ```
 
@@ -114,17 +114,17 @@ LibroLab/
 +-- sw.js                       # Service worker for offline static asset caching
 +-- manifest.webmanifest        # PWA manifest
 +-- backend/
-¦   +-- server.py               # Zero-dependency REST API & SQLite service
-¦   +-- test_server.py          # 15 end-to-end integration tests
-¦   +-- setup-oci.sh            # Oracle Cloud deployment script
+Â¦   +-- server.py               # Zero-dependency REST API & SQLite service
+Â¦   +-- test_server.py          # 15 end-to-end integration tests
+Â¦   +-- setup-oci.sh            # Oracle Cloud deployment script
 +-- pythonanywhere/
-¦   +-- wsgi.py                 # WSGI adapter serving landing, PWA, SEO & API
-¦   +-- web/                    # landing.html, terms.html, robots.txt, sitemap.xml
+Â¦   +-- wsgi.py                 # WSGI adapter serving landing, PWA, SEO & API
+Â¦   +-- web/                    # landing.html, terms.html, robots.txt, sitemap.xml
 +-- android/
-¦   +-- AndroidManifest.xml     # Permissions, SDK targets (23–35), security config
-¦   +-- build-apk.ps1           # Direct SDK APK build & signing script
-¦   +-- src/.../MainActivity.java
-¦   +-- store/                  # Play Store screenshots, feature graphic & AAB build script
+Â¦   +-- AndroidManifest.xml     # Permissions, SDK targets (23â€“35), security config
+Â¦   +-- build-apk.ps1           # Direct SDK APK build & signing script
+Â¦   +-- src/.../MainActivity.java
+Â¦   +-- store/                  # Play Store screenshots, feature graphic & AAB build script
 +-- brand/                      # SVG & PNG brand logos and icons
 +-- render.yaml                 # Render deployment blueprint
 ```
