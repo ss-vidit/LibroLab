@@ -13,3 +13,4 @@ __pycache__/
 /android/store/base/
 /android/store/linked/
 /android/store/icon.html
+*.pdf
