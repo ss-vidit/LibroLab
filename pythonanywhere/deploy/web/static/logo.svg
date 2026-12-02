@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" role="img" aria-label="LibroLab">
+  <g transform="translate(6,0)">
+    <circle cx="60" cy="60" r="43" fill="none" stroke="#806141" stroke-width="1.8"/>
+    <circle cx="60" cy="60" r="35" fill="none" stroke="#246b45" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+    <g fill="none" stroke="#246b45" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36 47c10-3.5 19-2.5 24 2.5v27c-6.5-4.5-15-5.5-24-2V47Z"/>
+      <path d="M60 49.5c5-5 13.5-6 24-2.5v27c-9-3.5-17.5-2.5-24 2v-27Z"/>
+      <path d="M60 49.5V77"/>
+    </g>
+    <g stroke="#806141" stroke-width="1.8" stroke-linecap="round">
+      <path d="M60 12v8M60 100v8M12 60h8M100 60h8"/>
+    </g>
+  </g>
+  <text x="126" y="65" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="600" fill="#201c17" letter-spacing="-1.3">LibroLab</text>
+  <path d="M127 78h236" stroke="#246b45" stroke-width="1.2" opacity="0.5"/>
+  <text x="128" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="3.1" fill="#806141">A READER'S MARKETPLACE</text>
+</svg>

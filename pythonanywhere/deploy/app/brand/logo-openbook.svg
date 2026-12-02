@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="LibroLab open book logo">
+  <g fill="none" stroke="#246b45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 40c19-6 37-4 50 3v52c-15-7-32-9-50-3V40Z"/>
+    <path d="M72 43c13-7 31-9 50-3v52c-18-6-35-4-50 3V43Z"/>
+    <path d="M72 43v52"/>
+    <path d="M36 56v24h18" stroke="#806141"/>
+  </g>
+  <text x="142" y="62" font-family="Georgia,serif" font-size="44" font-weight="600" fill="#201c17" letter-spacing="-1">Libro<tspan fill="#246b45">Lab</tspan></text>
+  <text x="144" y="86" font-family="Arial,sans-serif" font-size="10" letter-spacing="3.2" fill="#806141">READER'S MARKETPLACE</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LibroLab app icon">
+  <rect width="512" height="512" rx="112" fill="#246b45"/>
+  <circle cx="256" cy="256" r="166" fill="none" stroke="#f7f4ec" stroke-width="5" opacity="0.85"/>
+  <circle cx="256" cy="256" r="136" fill="none" stroke="#f7f4ec" stroke-width="4" stroke-dasharray="3 18" stroke-linecap="round" opacity="0.6"/>
+  <g fill="none" stroke="#f7f4ec" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M152 214c40-14 76-10 104 10v106c-28-20-64-24-104-10V214Z"/>
+    <path d="M256 224c28-20 64-24 104-10v106c-40-14-76-10-104 10V224Z"/>
+    <path d="M256 224v106"/>
+  </g>
+  <g stroke="#e6c98f" stroke-width="7" stroke-linecap="round">
+    <path d="M256 60v28M256 424v28M60 256h28M424 256h28"/>
+  </g>
+</svg>

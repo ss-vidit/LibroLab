@@ -1,0 +1,19 @@
+{
+  "name": "LibroLab",
+  "short_name": "LibroLab",
+  "description": "Buy and sell used books with readers in your city",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101314",
+  "theme_color": "#f7f4ec",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/librolab.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

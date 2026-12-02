@@ -1,0 +1,32 @@
+LibroLab deployment — PythonAnywhere user: prateekss
+====================================================
+
+1. Log in: https://www.pythonanywhere.com/
+
+2. Open the Files page and create this folder:
+   /home/prateekss/librolab/
+
+3. Upload pythonanywhere-deploy.zip into that folder, then unzip it there.
+   Final files must be:
+   /home/prateekss/librolab/server.py
+   /home/prateekss/librolab/wsgi.py
+
+   The app will create /home/prateekss/librolab-data/ automatically.
+
+4. Open the Web tab:
+   - Click "Add a new web app"
+   - Choose "Manual configuration"
+   - Choose Python 3.11 (or 3.10)
+   - Source code directory:  /home/prateekss/librolab
+   - WSGI configuration file: /home/prateekss/librolab/wsgi.py
+   - Click Reload
+
+5. Verify in a browser:
+   https://prateekss.pythonanywhere.com/api/health
+   Expected: {"ok":true,"service":"librolab-api"}
+
+   Also:
+   https://prateekss.pythonanywhere.com/privacy
+
+6. Send me the health-check result (or any error from the Web tab error log).
+   I will then update the APK to this URL and rebuild it.

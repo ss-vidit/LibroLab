@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="LibroLab seal logo">
+  <circle cx="60" cy="60" r="42" fill="none" stroke="#806141" stroke-width="2"/>
+  <circle cx="60" cy="60" r="34" fill="none" stroke="#246b45" stroke-width="2" stroke-dasharray="2 5"/>
+  <g fill="none" stroke="#246b45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37 48c10-3 19-2 23 2v26c-6-4-15-5-23-2V48Z"/>
+    <path d="M60 50c4-4 13-5 23-2v26c-8-3-17-2-23 2V50Z"/>
+    <path d="M60 50v26"/>
+  </g>
+  <path d="M60 30v8M60 82v8M30 60h8M82 60h8" stroke="#246b45" stroke-width="2"/>
+  <text x="118" y="64" font-family="Georgia,serif" font-size="43" font-weight="600" fill="#201c17" letter-spacing="-1">LibroLab</text>
+  <text x="120" y="86" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3" fill="#806141">A READER'S MARKETPLACE</text>
+</svg>

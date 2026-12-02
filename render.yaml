@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: librolab-marketplace-api
+    runtime: python
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: python -m py_compile backend/server.py
+    startCommand: python backend/server.py --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: librolab-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: LIBROLAB_DATA_DIR
+        value: /var/data
+      - key: LIBROLAB_TRUST_PROXY
+        value: "true"
+      - key: LIBROLAB_HTTPS_PROXY
+        value: "true"

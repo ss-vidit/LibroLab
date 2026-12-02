@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /app/
+Allow: /terms
+Allow: /privacy
+Disallow: /api/
+Disallow: /media/
+
+Sitemap: https://prateekss.pythonanywhere.com/sitemap.xml

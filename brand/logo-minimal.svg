@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="LibroLab minimal L logo">
+  <circle cx="62" cy="60" r="42" fill="#f7f4ec" stroke="#246b45" stroke-width="3"/>
+  <path d="M42 36v48h34" fill="none" stroke="#246b45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 40c10-2 18-1 26 3v40c-8-4-16-5-26-3" fill="none" stroke="#806141" stroke-width="3" stroke-linecap="round"/>
+  <text x="124" y="66" font-family="Georgia,serif" font-size="46" font-weight="500" fill="#201c17" letter-spacing="-1.5">LibroLab</text>
+  <text x="126" y="88" font-family="Arial,sans-serif" font-size="9.5" letter-spacing="3.4" fill="#806141">USED BOOKS · CITY BY CITY</text>
+</svg>
