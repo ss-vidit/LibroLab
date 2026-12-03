@@ -1340,7 +1340,7 @@ function wireStaticIconsAndEvents() {
   $("#authToggleBtn").addEventListener("click", () => openAuthSheet(!authModeRegister));
   $("#authAdminBtn").addEventListener("click", () => openAuthSheet(false));
   $("#authForgotBtn").addEventListener("click", () => {
-    toast("Email pd@admin.com with your account email to request a password reset");
+    toast("Email librolab.support@gmail.com with your account email to request a password reset");
   });
   $("#authGpsBtn").addEventListener("click", () => {
     navigator.geolocation?.getCurrentPosition(pos => {

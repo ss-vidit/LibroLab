@@ -8,8 +8,8 @@
 - **Target SDK:** 35 · **Min SDK:** 23
 - **Release keystore:** `android/store/librolab-release.keystore`
   - Alias: `librolab`
-  - Store/key password: `LibroLab!2026#Release`
-  - **Back this keystore up privately. If you lose it you cannot update the app.**
+  - Store/key password: set `LIBROLAB_RELEASE_PASSWORD` in your environment. The value is not stored in this repository.
+  - **Back this keystore and its password up privately. If you lose them you cannot update the app.**
 
 The AAB was built with `aapt2` (proto format) + `bundletool 1.17.2`, then signed with `jarsigner` (SHA-256withRSA). Verified with `jarsigner -verify`.
 
@@ -79,7 +79,7 @@ No data is sold, no third-party ads, no payment data collected in the app.
 3. **Privacy policy URL** — replace the temporary tunnel URL.
 4. **Real-device test** — install the AAB-generated APK on at least one phone before release. Emulation cannot verify touch targets, safe areas, keyboard behavior, or WebView rendering.
 5. **Store signing** — Play Console may offer to sign the app for you. If you opt in, keep your local keystore safe anyway.
-6. **App access / tester accounts** — if you add a login requirement, provide `pd@admin.com` (password `PDlibro`) or a normal test account.
+6. **App access / tester accounts** — if you add a login requirement, provide the admin test account (password held privately) or a normal test account. Public support contact: `librolab.support@gmail.com`.
 
 ## What could not be verified here
 

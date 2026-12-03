@@ -1,3 +1,4 @@
+# Windows build. macOS/Linux: use build-aab.sh in the same folder.
 $ErrorActionPreference = "Stop"
 $store = $PSScriptRoot
 $project = (Resolve-Path (Join-Path $store "..\..")).Path

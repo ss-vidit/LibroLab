@@ -1442,7 +1442,7 @@ class LibroLabHandler(BaseHTTPRequestHandler):
 <h2>How we use it</h2><p>To create accounts, show nearby listings, connect buyers and sellers, prevent abuse, and enforce listing/chat limits. We do not sell your data and we do not run ads.</p>
 <h2>Storage and sharing</h2><p>Data is stored in a SQLite database and uploaded photos on the API server. Messages and contact details are visible only to the participants in a conversation. Listing photos are publicly accessible by their URL. The API is served through a reverse proxy/tunnel; that provider may see request metadata.</p>
 <h2>Retention and your choices</h2><p>Sessions expire after 30 days. Deleted listings are removed from the database and their photo files are deleted. You can request account deletion by contacting the operator. No payment information is collected in the app; payments and handovers are arranged directly between users.</p>
-<h2>Contact</h2><p>Contact the operator at pd@admin.com.</p>
+<h2>Contact</h2><p>Contact the operator at librolab.support@gmail.com.</p>
 </html>"""
             payload = privacy.encode("utf-8")
             self.send_response(200)

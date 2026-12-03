@@ -10,20 +10,20 @@ The API, `/api/health`, and `/privacy` keep working as before.
 ## What is in `librolab-pwa-deploy.zip`
 
 ```text
-wsgi.py          updated: serves landing, PWA, privacy, and API
-server.py        unchanged backend
+wsgi.py          updated: serves landing, PWA, privacy, API, and the APK download
+server.py        updated: support contact on /privacy
 web/             landing.html, terms.html, static assets
-app/             index.html, app.js, sw.js, manifest, assets, logo
+app/             index.html, app.js, api-config.js, sw.js, manifest, assets, logo
 downloads/       LibroLab-v1.1.apk for the Download Android app link
 ```
 
 ## Deploy
 
 1. Upload `librolab-pwa-deploy.zip` to `/home/prateekss/` on PythonAnywhere.
-2. In a Bash console:
+2. In a Bash console, unzip it into the folder the web app actually loads from:
    ```bash
-   cd ~
-   unzip -o librolab-pwa-deploy.zip
+   cd ~/librolab
+   unzip -o ~/librolab-pwa-deploy.zip
    ```
 3. PythonAnywhere **Web** tab → **Reload** `prateekss.pythonanywhere.com`.
 4. Open:

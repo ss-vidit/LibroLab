@@ -1,3 +1,4 @@
+# Windows helper. macOS/Linux: use run-backend.sh in the same folder.
 param(
     [switch]$LAN
 )

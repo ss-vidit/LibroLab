@@ -1,3 +1,4 @@
+# Windows build. macOS/Linux: use build-apk.sh in the same folder.
 $ErrorActionPreference = "Stop"
 
 $projectRoot = Split-Path -Parent $PSScriptRoot

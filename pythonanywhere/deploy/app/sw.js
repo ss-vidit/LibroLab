@@ -1,4 +1,4 @@
-const CACHE = "librolab-v49";
+const CACHE = "librolab-v50";
 const ASSETS = [
   "./",
   "./index.html",

@@ -24,6 +24,6 @@ Sessions expire after 30 days. Deleted listings are removed from the database an
 
 ## Contact
 
-Contact the operator at **pd@admin.com**.
+Contact the operator at **librolab.support@gmail.com**.
 
 > Before publishing, host this policy at a permanent public URL and paste that URL into the Play Console privacy policy field.
